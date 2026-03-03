@@ -1,0 +1,2 @@
+﻿model_id,video_file,fps,resolution,input_tokens,output_tokens,response_time_sec,is_incident,threat_classification,description
+unsloth/Ministral-3-3B-Instruct-2512,ruch uliczny - potrącenie kierującego hulajnogą_after_0004000ms.mp4,1.0,"(1024, 576)",3079,88,12.62,True,Violence,"Person in Frame 1 appears to be acting erratically, possibly in distress or fleeing, while a vehicle is observed in proximity. Frame 3 shows a person crouching or falling on the road, potentially injured or in a compromised state, indicating a sudden and violent event."

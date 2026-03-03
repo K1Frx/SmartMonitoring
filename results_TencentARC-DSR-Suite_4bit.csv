@@ -1,0 +1,7 @@
+﻿model_id,video_file,fps,resolution,input_tokens,output_tokens,response_time_sec,is_incident,threat_classification,description
+TencentARC/DSR_Suite-Model,ruch uliczny - potrącenie kierującego hulajnogą_after_0004000ms.mp4,1.0,"(1024, 576)",765,45,8.1,True,Collision,"A car loses control and crashes into a pedestrian crossing, causing the pedestrian to fall."
+TencentARC/DSR_Suite-Model,ruch uliczny - potrącenie kierującego hulajnogą_before_0001000ms.mp4,1.0,"(1024, 576)",765,42,5.06,False,Normal Traffic,A white car drives through a crosswalk at a street intersection.
+TencentARC/DSR_Suite-Model,ruch uliczny - zderzenie czołowe rozpędzonego samochodu i małego traktora_after_0009000ms.mp4,1.0,"(1024, 576)",761,48,5.69,True,Collision,"A vehicle appears to be moving erratically and collides with another vehicle, causing a significant disturbance."
+TencentARC/DSR_Suite-Model,ruch uliczny - zderzenie czołowe rozpędzonego samochodu i małego traktora_before_0006000ms.mp4,1.0,"(1024, 576)",761,39,4.9,False,Normal Traffic,A street scene with vehicles moving along the road.
+TencentARC/DSR_Suite-Model,wewnątrz - pożar balonów z helem_after_0010000ms.mp4,1.0,"(1024, 576)",803,52,6.14,False,Normal Activity,A group of people are entering a building through a glass door. Balloons are being carried by one individual.
+TencentARC/DSR_Suite-Model,wewnątrz - pożar balonów z helem_before_0007000ms.mp4,1.0,"(1024, 576)",803,51,5.99,False,Normal Activity,"A group of people are gathered near a glass door with balloons and confetti, suggesting a celebratory event."
